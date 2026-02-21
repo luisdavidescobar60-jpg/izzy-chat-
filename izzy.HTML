@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro Izzy Chat Bot</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, #36d1dc, #5b86e5);
+        }
+
+        .contenedor {
+            background: white;
+            padding: 30px;
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: #5b86e5;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4a6fd1;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+    <h2>Registro Izzy Chat Bot</h2>
+
+    <form id="formulario">
+        Usuario:
+        <input type="text" id="usuario" required>
+
+        Correo Electrónico:
+        <input type="email" id="correo" required>
+
+        Contraseña:
+        <input type="password" id="clave" required>
+
+        <button type="submit">Registrarse</button>
+    </form>
+</div>
+
+<script>
+    const formulario = document.getElementById("formulario");
+
+    formulario.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        let usuario = document.getElementById("usuario").value;
+        let correo = document.getElementById("correo").value;
+
+        alert("Registro completado\nUsuario: " + usuario + "\nCorreo: " + correo);
+    });
+</script>
+
+</body>
+</html>
